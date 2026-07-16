@@ -1,3 +1,4 @@
+
 # Salesforce DX Project
 
 Salesforce DX is a development approach that brings source-driven development, team collaboration, and continuous integration to the Salesforce Platform. Instead of working directly in an org through a web browser, you work with metadata as source files in a local DX project, track changes in version control, and deploy through automated processes.
@@ -26,7 +27,11 @@ See [Salesforce DX Project Configuration](https://developer.salesforce.com/docs/
 
 ## Get Started
 
-Ready to start developing? The [Get Started with Salesforce DX](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_get_started_dx.htm) guide walks you through your first project, from creating a scratch org to creating a simple Apex class or LWC to deploying your code to a sandbox.
+Ready to start developing? The [Get Started with Salesforce DX](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_get_started_dx.htm) guide walks you through your first project, from creating a scratch org to creating a simple Apex class or LWC to deploying your code
+## Reports
+<img width="1907" height="912" alt="Screenshot 2026-07-16 120352" src="https://github.com/user-attachments/assets/e4a229ef-e555-4f14-a16b-bf756ab06f50" />
+## Dashboard
+<img width="1917" height="907" alt="Screenshot 2026-07-16 120907" src="https://github.com/user-attachments/assets/60565f82-c90b-47c8-a467-75c4475c32d1" />
 
 ## Common Salesforce CLI Commands
 
