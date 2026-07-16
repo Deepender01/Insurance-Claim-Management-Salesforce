@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Claimed_Amount_cannot_exceed_Sum_Insured</fullName>
+    <active>true</active>
+    <errorConditionFormula>Claimed_Amount__c &gt; 0</errorConditionFormula>
+    <errorMessage>Claimed Amount exceeds Policy Coverage.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Email_when_kyc</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ISPICKVAL(KYC__c,&quot;Verified&quot;),
+ISBLANK(Email__c)
+)</errorConditionFormula>
+    <errorMessage>Email is required for Verified KYC.</errorMessage>
+</ValidationRule>

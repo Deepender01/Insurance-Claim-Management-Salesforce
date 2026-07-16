@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Premium_cannot_exceed_Sum_Insured</fullName>
+    <active>true</active>
+    <errorConditionFormula>Premium_Amount__c &gt; Sum__c</errorConditionFormula>
+    <errorMessage>Premium Amount cannot exceed Sum Insured</errorMessage>
+</ValidationRule>
